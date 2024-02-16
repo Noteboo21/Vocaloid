@@ -1,7 +1,9 @@
 # googlefinance
 Python module to get stock data from Google Finance API
 
-This module provides **no delay**, **real time** stock data in NYSE & NASDAQ.  [yahoo-finance](https://github.com/lukaszbanasiak/yahoo-finance)'s data is delayed by 15 min, but it provides apis to fetch historical day-by-day stock data.
+This module provides **no delay**, **real time** stock data in NYSE & NASDAQ. 
+ 
+Another awesome module, [yahoo-finance](https://github.com/lukaszbanasiak/yahoo-finance)'s data is delayed by 15 min, but it provides convenient apis to fetch historical day-by-day stock data.
 
 ##Install
 From PyPI with pip:
